@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Sentinel Web Monitor</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="dashboard">
+      <header>
+        <h1>Sentinel System Monitor</h1>
+        <p id="status">Status: <span>Live</span></p>
+      </header>
+
+      <div class="metrics-grid">
+        <div class="metric-card">
+          <h3>CPU Usage</h3>
+          <div class="progress-circle" id="cpu-circle" style="--percent: 0">
+            <span id="cpu-val">0%</span>
+          </div>
+        </div>
+        <div class="metric-card">
+          <h3>Memory Usage</h3>
+          <div class="progress-circle" id="mem-circle" style="--percent: 0">
+            <span id="mem-val">0%</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="process-section">
+        <h3>Active Processes</h3>
+        <table id="process-table">
+          <thead>
+            <tr>
+              <th>Process</th>
+              <th>Load</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="process-body"></tbody>
+        </table>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
